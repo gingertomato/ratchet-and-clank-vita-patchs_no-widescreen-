@@ -6,6 +6,8 @@ European *Ratchet & Clank Trilogy* (`PCSF00482`), and the European standalone
 releases of *Ratchet & Clank* (`PCSF00484`), *Ratchet & Clank 2*
 (`PCSF00485`) and *Ratchet & Clank 3* (`PCSF00486`).
 
+All FMV widescreen lines have been commented out of the combined version.
+
 ## RC3 multiplayer restoration — experimental
 
 The [RC3 restoration project](rc3-multiplayer-restoration/README.md) now contains
